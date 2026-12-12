@@ -2147,6 +2147,7 @@ Recent news of this GitHub repo are listed as follows.
 - ***Generate Any Scene:*** Scene Graph Driven Data Synthesis for Visual Generation Training [[Paper]](https://openreview.net/forum?id=EwdWR6lfvW)
 - ***ViPO:*** Visual Preference Optimization at Scale [[Paper]](https://openreview.net/forum?id=x5zP3k64Nl)
 - ***OpenGPT-4o-Image:*** A Comprehensive Dataset for Advanced Image Generation and Editing [[Paper]](https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26c/chen26c.pdf) [[Dataset]](https://huggingface.co/datasets/WINDop/OpenGPT-4o-Image)
+- ***LongBanana:*** An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis [[Paper]](https://arxiv.org/abs/2611.06856) [[Code]](https://github.com/TIGER-AI-Lab/LongBanana) [[Dataset]](https://huggingface.co/datasets/Kwai-Kolors/LongBanana)
 
 
 [<u><small><🎯Back to Top></small></u>](#contents)
