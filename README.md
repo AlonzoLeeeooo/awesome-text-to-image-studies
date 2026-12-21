@@ -1443,6 +1443,9 @@ Recent news of this GitHub repo are listed as follows.
 
 <!-- omit in toc -->
 ## Personalized Text-to-Image Generation
+- <span id="personalized-year-2027">**Year 2027**</span>
+  - **ICLR**
+    - ***AutoRef:*** Harness Optimization for Agentic Multi-Reference Image Generation [[Paper]](https://openreview.net/forum?id=e8sL4CCesk) [[Code]](https://github.com/KuOnoda/AutoRef)
 - <span id="personalized-year-2026">**Year 2026**</span>
   - **CVPR**
     - ***The Consistency Critic:*** Correcting Inconsistencies in Generated Images via Reference-Guided Attentive Alignment [[Paper]](https://arxiv.org/abs/2511.20614)
